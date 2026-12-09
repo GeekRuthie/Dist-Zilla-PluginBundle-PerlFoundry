@@ -1,8 +1,8 @@
 package Dist::Zilla::PluginBundle::PerlFoundry;
 use Modern::Perl;
 
-# VERSION
-# AUTHORITY
+our $VERSION   = '1.0002';           # VERSION
+our $AUTHORITY = 'cpan:GEEKRUTH';    # AUTHORITY
 
 # ABSTRACT: Create distributions like the PerlFoundry
 
@@ -138,9 +138,8 @@ sub configure {
                 authority      => $arg->{authority},
                 locate_comment => 1,
             },
-        ], 
-        [
-            PerlTidy => {
+        ],
+        [   PerlTidy => {
                 perltidyrc => 'perltidyrc',
             }
         ],
@@ -289,6 +288,14 @@ __END__
 =pod
 
 =encoding UTF-8
+
+=head1 NAME
+
+Dist::Zilla::PluginBundle::PerlFoundry - Create distributions like the PerlFoundry
+
+=head1 VERSION
+
+version 1.0002
 
 =head1 DESCRIPTION
 
@@ -506,5 +513,16 @@ The name of the upstream repo.
 Defaults to C<origin>.
 
 =back
+
+=head1 AUTHOR
+
+D Ruth Holloway <ruth@perlfoundry.org>
+
+=head1 COPYRIGHT AND LICENSE
+
+This software is copyright (c) 2026 by D Ruth Holloway.
+
+This is free software; you can redistribute it and/or modify it under
+the same terms as the Perl 5 programming language system itself.
 
 =cut
