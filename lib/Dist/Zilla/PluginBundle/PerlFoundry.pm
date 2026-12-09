@@ -111,7 +111,6 @@ sub configure {
     $self->add_plugins(
         qw/
           License
-          Covenant
           ContributorCovenant
           InstallGuide
           /,
@@ -335,7 +334,6 @@ her distributions. It's roughly equivalent to
     ; Distribution policies and documentation
 
     [License]
-    [Covenant]
     [ContributorCovenant]
     [InstallGuide]
 
