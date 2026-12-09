@@ -2,10 +2,13 @@ Revision history for Dist-Zilla-PluginBundle-PerlFoundry
 
 {{$NEXT}}
 
+1.0001    2026-12-09 11:52:19-05:00 America/New_York
  [REVISION]
  - Remove author pledge, fix a template
 
-1.0000    2026-12-09 11:41:41-05:00 America/New_York
+ [STATISTICS]
+ - code churn: 4 files changed, 4 insertions(+), 11 deletions(-)
+
+1.0000 2026-12-09T11:41:41-05:00 America/New_York
  [MAJOR]
  - First version.
-
