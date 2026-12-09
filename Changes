@@ -3,6 +3,7 @@ Revision history for Dist-Zilla-PluginBundle-PerlFoundry
 {{$NEXT}}
  [REVISION]
  - Found a stray Codeberg reference
+ - Don't create repos on mint
 
 1.0001    2026-12-09 11:52:19-05:00 America/New_York
  [REVISION]
