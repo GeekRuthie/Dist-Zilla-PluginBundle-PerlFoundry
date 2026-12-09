@@ -1,0 +1,21 @@
+Revision history for {{$dist->name}}
+
+{{ '{{$NEXT}}' }}
+
+  [MAJOR]
+  - First version.
+
+  [API CHANGE]
+
+  [MINOR]
+
+  [NEW FEATURES]
+
+  [ENHANCEMENTS]
+
+  [REVISION]
+
+  [BUG FIXES]
+
+  [DOCUMENTATION]
+
